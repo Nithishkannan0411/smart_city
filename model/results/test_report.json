@@ -1,0 +1,28 @@
+{
+  "test_date": "2026-06-02T12:33:09.455067",
+  "lstm_model": {
+    "model_file": "traffic_lstm.keras",
+    "metrics": {
+      "test_mse": 0.01570655219256878,
+      "test_mae": 0.10795781016349792,
+      "test_rmse": 18.924194183126094,
+      "test_mae_display": 16.301625983108163,
+      "test_r2": 0.358598691129827,
+      "test_mape_percent": 22.976726562577777
+    },
+    "test_samples": 2914
+  },
+  "yolo_model": {
+    "model_name": "yolov8n.pt",
+    "stats": {
+      "images_tested": 100,
+      "total_people_detected": 977,
+      "average_count": 9.77,
+      "median_count": 8.0,
+      "std_count": 5.608174048798428,
+      "min_count": 0,
+      "max_count": 25,
+      "zero_detection_count": 1
+    }
+  }
+}
